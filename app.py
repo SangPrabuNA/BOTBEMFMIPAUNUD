@@ -12,13 +12,13 @@ def initialize_llm():
     """
     # Masukkan API key Anda langsung sebagai string di bawah ini.
     # Ganti tulisan "MASUKKAN_API_KEY_GROQ_ANDA_DI_SINI" dengan API key Anda.
-    groq_api_key = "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"
+    groq_api_key = "apikey"
 
     # --- TAMBAHAN KODE DEBUG ---
     # Baris ini akan mencetak 4 karakter terakhir API key Anda ke terminal.
     # Ini untuk memastikan file yang benar sedang dijalankan dengan key yang benar.
     print("--- DEBUG INFO ---")
-    if groq_api_key and groq_api_key != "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":
+    if groq_api_key and groq_api_key != "apikey":
         print(f"Mencoba inisialisasi dengan API Key yang berakhiran: ...{groq_api_key[-4:]}")
     else:
         print("API Key belum dimasukkan atau masih menggunakan placeholder.")
