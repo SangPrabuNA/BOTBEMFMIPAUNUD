@@ -13,7 +13,6 @@ from langchain_community.document_loaders import TextLoader
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 
-# --- 1. Konfigurasi dan Inisialisasi Model ---
 
 def initialize_llm():
     """
@@ -27,7 +26,7 @@ def initialize_llm():
         if not groq_api_key:
             st.error("GROQ_API_KEY tidak ditemukan di file .env Anda. Harap periksa kembali.")
             return None
-        return ChatGroq(model_name="llama3-8b-8192", groq_api_key=groq_api_key)
+        return ChatGroq(model_name="llama-3.1-8b-instant", groq_api_key=groq_api_key)
     except Exception as e:
         st.error(f"Gagal menginisialisasi model Groq. Pastikan API key Anda valid. Error: {e}")
         return None
